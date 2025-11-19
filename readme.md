@@ -12,6 +12,9 @@ This architecture utilizes AWS Strands' model-driven approach, relying on the Ol
 * Comparative studies: Multiple runs to compare different objectives
 * Constraint-based iteration: Adjusting parameters to meet delivery time/coverage/fleet limits
 
+## Chat with Optimization Agent
+<img src="./Chatbot_Image.png" alt="Local File in Working Folder" width="500" />
+
 ## Top level Architectural Diagram
 <img src="./Architecture.png" alt="Local File in Working Folder" width="1000" />
 
