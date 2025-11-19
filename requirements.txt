@@ -1,0 +1,14 @@
+# FastAPI and Solver
+fastapi
+uvicorn
+pydantic
+httpx
+pyomo
+highspy
+
+# UI
+streamlit
+
+# Strands and Ollama
+strands-agents
+strands-agents-tools
